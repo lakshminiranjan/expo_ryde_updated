@@ -18,3 +18,8 @@ web-build/
 
 expo-env.d.ts
 # @end expo-cli
+
+# environment secrets - never commit real values
+.env
+.env.*
+!.env.example
